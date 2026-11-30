@@ -86,7 +86,7 @@ Deze opdracht is done als:
 - [x] Je maakt gebruik van de gedeelde stylesheet, de CSS cascade, specificity en custom properties
 - [x] Je hebt aantoonbaar gebruik gemaakt van Gestalt principes voor de layout en compositie
 - [x] Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt
-- [ ] Je hebt gestructureerd en iteratief aan de hand van issues de feedback van de opdrachtgever verwerkt en deze getest voor eindgebruikers
-- [ ] Jouw website voldoet aan de huisstijl van de opdrachtgever
+- [x] Je hebt gestructureerd en iteratief aan de hand van issues de feedback van de opdrachtgever verwerkt en deze getest voor eindgebruikers
+- [x] Jouw website voldoet aan de huisstijl van de opdrachtgever
 
 This project is licensed under the terms of the [MIT license](./LICENSE).
